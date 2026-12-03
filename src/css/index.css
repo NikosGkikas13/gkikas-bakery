@@ -20,6 +20,10 @@
   --gold: #e0bc6a;
   --sage: #94a886;
 
+  /* Motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
   /* Surfaces */
   --card-bg: #241d16;
   --border: #3a3028;
@@ -149,11 +153,11 @@ img {
   cursor: pointer;
   transition:
     background 0.3s,
-    transform 0.15s,
+    transform 160ms var(--ease-out),
     box-shadow 0.3s;
 
   &:active {
-    transform: translateY(0);
+    transform: scale(0.97);
   }
   &:focus-visible {
     outline: 2px solid var(--accent);
@@ -166,10 +170,12 @@ img {
   color: #fff;
   padding: 0.875rem 2rem;
 
-  &:hover {
-    background: var(--accent-hover);
-    transform: translateY(-1px);
-    box-shadow: var(--shadow);
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
   }
 }
 
@@ -179,9 +185,11 @@ img {
   padding: 0.875rem 2rem;
   border: 2px solid var(--accent-border);
 
-  &:hover {
-    background: var(--accent-light);
-    transform: translateY(-1px);
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background: var(--accent-light);
+      transform: translateY(-1px);
+    }
   }
 }
 

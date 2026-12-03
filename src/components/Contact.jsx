@@ -72,6 +72,7 @@ function Contact() {
               src="https://maps.google.com/maps?q=4XX8%2BM8+Marathon&output=embed&z=16"
               allowFullScreen
               loading="lazy"
+              onLoad={(e) => (e.currentTarget.dataset.loaded = '')}
               referrerPolicy="no-referrer-when-downgrade"
             />
           </div>

@@ -81,25 +81,28 @@ function Navbar({ activeSection }) {
         </div>
       </div>
 
-      {menuOpen && (
-        <div className="navbar__mobile-backdrop" onClick={() => setMenuOpen(false)}>
-          <div className="navbar__mobile" onClick={e => e.stopPropagation()}>
-            <ul>
-              {NAV_KEYS.map(({ key, href }) => (
-                <li key={href}>
-                  <a
-                    href={href}
-                    className={activeSection === href.slice(1) ? 'active' : ''}
-                    onClick={() => setMenuOpen(false)}
-                  >
-                    {t.nav[key]}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+      <div
+        className="navbar__mobile-backdrop"
+        data-open={menuOpen || undefined}
+        inert={!menuOpen}
+        onClick={() => setMenuOpen(false)}
+      >
+        <div className="navbar__mobile" onClick={e => e.stopPropagation()}>
+          <ul>
+            {NAV_KEYS.map(({ key, href }) => (
+              <li key={href}>
+                <a
+                  href={href}
+                  className={activeSection === href.slice(1) ? 'active' : ''}
+                  onClick={() => setMenuOpen(false)}
+                >
+                  {t.nav[key]}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
-      )}
+      </div>
     </nav>
   )
 }

@@ -93,4 +93,15 @@
   border-radius: 16px;
   box-shadow: var(--shadow);
   display: block;
+  opacity: 0;
+  transition: opacity 400ms var(--ease-out);
+
+  &[data-loaded] {
+    opacity: 1;
+  }
+}
+
+.contact__map {
+  background: var(--card-bg);
+  border-radius: 16px;
 }
