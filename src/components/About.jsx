@@ -7,25 +7,20 @@ function About() {
   return (
     <section id="about" className="about section">
       <div className="about__inner container">
-        <div className="about__image reveal">
-          <img src={aboutImg} alt="Gkikas Bakery" />
-        </div>
-        <div className="about__content reveal">
-          <span className="about__label">{t.about.label}</span>
+        <div className="about__content">
           <h2>{t.about.h2}</h2>
           <p>{t.about.p1}</p>
           <p>{t.about.p2}</p>
-          <div className="about__stats">
-            <div className="about__stat">
-              <strong>{t.about.stat1Value}</strong>
-              <span>{t.about.stat1Label}</span>
-            </div>
-            <div className="about__stat">
-              <strong>{t.about.stat2Value}</strong>
-              <span>{t.about.stat2Label}</span>
-            </div>
-          </div>
         </div>
+        <figure className="about__image">
+          <img
+            src={aboutImg}
+            alt="Iced coffee and koulourakia on a lace tablecloth beside a vintage radio"
+            loading="lazy"
+            decoding="async"
+          />
+        </figure>
+        <p className="about__line">{t.about.line}</p>
       </div>
     </section>
   );

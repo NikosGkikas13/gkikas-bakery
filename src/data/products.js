@@ -6,7 +6,7 @@ export const products = [
     category: "bread",
     description: "Handcrafted loaves baked fresh every morning.",
     description_el: "Χειροποίητα καρβέλια ψημένα φρέσκα κάθε πρωί.",
-    emoji: "🍞",
+    icon: "p-bread",
   },
   {
     id: "biscuits",
@@ -17,7 +17,7 @@ export const products = [
       "Traditional butter and sesame biscuits, crisp and golden, baked to family recipes.",
     description_el:
       "Παραδοσιακά κουλουράκια βουτύρου και σουσαμιού, τραγανά και χρυσά, από οικογενειακές συνταγές.",
-    emoji: "🍪",
+    icon: "p-biscuits",
   },
   {
     id: "breakfast",
@@ -28,7 +28,7 @@ export const products = [
       "Croissants, cheese pies, and savory pastries — the perfect start to your day.",
     description_el:
       "Κρουασάν, τυρόπιτες και αλμυρά γλυκίσματα — η τέλεια αρχή για τη μέρα σας.",
-    emoji: "🥐",
+    icon: "p-breakfast",
   },
   {
     id: "syrup-desserts",
@@ -39,7 +39,7 @@ export const products = [
       "Baklava, revani, and classic Greek sweets drenched in fragrant honey syrup.",
     description_el:
       "Μπακλαβάς, ρεβανί και κλασικά ελληνικά γλυκά μουσκεμένα σε αρωματικό σιρόπι μελιού.",
-    emoji: "🍯",
+    icon: "p-syrup",
   },
   {
     id: "ice-cream",
@@ -50,7 +50,7 @@ export const products = [
       "Mini ice creams in various flavors and spectacular frozen layer cakes.",
     description_el:
       "Παγωτίνια σε διάφορες γεύσεις και εντυπωσιακές τούρτες παγωτού.",
-    emoji: "🍨",
+    icon: "p-ice-cream",
   },
   {
     id: "coffee",
@@ -61,7 +61,7 @@ export const products = [
       "Espresso, frappé, and Greek coffee — the perfect companion to any sweet.",
     description_el:
       "Εσπρέσο, φραπέ και ελληνικός καφές — ο τέλειος σύντροφος για κάθε γλυκό.",
-    emoji: "☕",
+    icon: "p-coffee",
   },
 ];
 
